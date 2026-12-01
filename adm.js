@@ -1,5 +1,5 @@
 'use strict';
-const API_URL = 'https://script.google.com/macros/s/AKfycbxZQ92m4cXwnRLI5zvZCpIDNHQz9zCoygygsa3Xv_A4kGfNNli4HZ55wRfebL7Ek2aV/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbzs-s9z1UpjrD62wKC0pPwdteaa2myVsfW-8KlhJ_8jJIBvlf0K6DaKHGIWCjSr0Kcf/exec';
 const MAX_NB = 35;
 const CARRINHOS = ['Carrinho 1', 'Carrinho 2'];
 let _cache = null;
